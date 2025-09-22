@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Contacts Webpage</title>
+    <meta name="description" content="this is a simple form in order to enter your data and contact us easily">
+
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Articles about the frontend">
+    <meta
+      property="og:description"
+      content="There is some articles in order to perfectlly master learning frontend written by super doctors specialized in this field"
+    >
+    <meta
+      property="og:image"
+      content="https://example.com/images/frontend-preview.jpg"
+    >
+    <meta property="og:image:alt" content="this is our website logo" >
+    <meta property="og:url" content="https://example.com/traning.html">
+
+    <meta property="og:type" content="website">
+
+    <style>
+        * {
+        padding: 0%;
+        margin: 0%;
+      }
+
+      nav {
+        position: fixed;
+        background-color: azure;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        top: 0;
+        box-shadow: 2px 2px 20px rgb(66, 65, 65);
+      }
+
+      #Title {
+        margin: 2rem;
+      }
+
+      #Links {
+        margin: 1rem 1rem;
+      }
+
+      #Links ul {
+        display: flex;
+      }
+
+      li {
+        margin: 1rem;
+        list-style: none;
+        font-weight: bolder;
+        font-size: 1.3rem;
+      }
+
+      header h1 {
+        margin: 190px 30rem 0rem;
+        margin-bottom: 1rem;
+        font-size: 3rem;
+      }
+
+      header p {
+        margin: 0rem 32rem 10rem;
+        font-size: 1.6rem;
+      }
+
+      form {
+        width: 50%;
+        text-align: center;
+        margin: 5rem 22rem;
+      }
+
+      fieldset {
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      #btn{
+        padding: .6rem;
+        width: 20%;
+      }
+      </style>
+
+
+</head>
+<body>
+         <nav>
+      <div id="Title" role="region" aria-label="website title">
+        <p>FRONTEND WEB</p>
+      </div>
+      <div id="Links" role="navigation" aria-label="the pages links">
+        <ul>
+          <li><a href="traning.html">Home</a></li>
+          <li>/</li>
+          <li><a href="projects.html">Projects</a></li>
+          <li>/</li>
+          <li><a href="articles.html">Articles</a></li>
+          <li>/</li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header>
+      <h1>Frontend Developers</h1>
+      <p><em>Html only</em> , easy way to learn Html</p>
+      <hr>
+    </header>
+
+
+    <form action="traning.html">
+        <fieldset>
+            <legend>Personal information:</legend>
+            <p>
+            <label for="name">Name :</label>
+            <input id="name" type="text" placeholder="Enter Your Name" pattern="[a-zA-Z]{3,}" required>
+            </p>
+
+            <p>
+            <label for="Email">Email :</label>
+            <input id="Email" type="email" placeholder="Enter Your email" pattern="^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
+  title="Enter a valid email like name@example.com" required>
+            </p>
+
+            <p>
+            <label for="password">password :</label>
+            <input id="password" type="password" placeholder="Enter Your password" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}"
+    title="Password must be at least 8 characters long, include uppercase, lowercase, number, and special character." required>
+            </p>
+
+            <p>
+            <label for="Favcourse">What you Want to learn</label>
+            <select name="fav" id="Favcourse">
+                <option value="Courses">Html</option>
+                <option value="Courses">Css</option>
+                <option value="Courses">Javascript</option>
+            </select>
+            </p>
+
+            <p>
+            <label for="remember">Remember Me</label>
+            <input id="remember" type="checkbox">
+            </p>
+
+            <p>
+                <button id="btn" aria-label="submit your form">Submit</button>
+            </p>
+        </fieldset>
+    </form>
+
+</body>
+</html>
